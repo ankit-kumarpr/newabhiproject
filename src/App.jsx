@@ -1,7 +1,7 @@
 import React from 'react';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
-import Header from './components/Header.jsx';
-import Footer from './components/Footer.jsx';
+import Header from './Components/Header.jsx';
+import Footer from './Components/Footer.jsx';
 import Home from './pages/Home';
 import AddLostPet from './pages/AddLostPet';
 import AddFoundPet from './pages/AddFoundPet';

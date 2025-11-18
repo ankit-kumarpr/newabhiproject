@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
-import TestimonialCard from '../components/TestimonialCard.jsx';
+import PetCard from '../Components/PetCard.jsx';
+import TestimonialCard from '../Components/TestimonialCard.jsx';
 
 const Home = () => {
   const [lostPets, setLostPets] = useState([]);
